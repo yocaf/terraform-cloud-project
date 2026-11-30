@@ -39,9 +39,6 @@ resource "aws_autoscaling_group" "this" {
     version = aws_launch_template.this.latest_version
   }
 
-  instance_refresh {
-    strategy = "Rolling"
-  }
 
   dynamic "tag" {
     for_each = merge(var.tags, { Name = "${var.name_prefix}-app" })
