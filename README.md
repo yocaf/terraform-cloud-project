@@ -55,3 +55,4 @@ Facturés : NAT Gateway, ALB, EC2, volumes EBS, RDS, IP publiques, Secrets Manag
 - `ExpiredToken` : recopier les identifiants du lab.
 - Cibles `Unhealthy` : attendre 3 à 5 minutes, puis vérifier la route NAT et le user_data.
 - Erreur `use_lockfile` : Terraform 1.11 ou plus requis.
+
